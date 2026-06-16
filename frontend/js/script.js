@@ -3,7 +3,6 @@ const form = document.getElementById("newTaskForm");
 
 // --------------------------- HELPER FUNCTIONS ----------------
 // WILL ONLY DEAL WITH MANIPULATING THE UI
-//GET TASK FROM THE DATABASE AND LIST INTO THE TABLE
 async function displayTasks() {
     const tasks = await getTasks();
     const toDoList = document.getElementById("toDoList");
